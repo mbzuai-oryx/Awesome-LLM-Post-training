@@ -144,6 +144,8 @@ A taxonomy of post-training approaches for **LLMs**, categorized into Fine-tunin
 
 * Squeeze the Soaked Sponge: Efficient Off-policy Reinforcement Finetuning for Large Language Model [[Paper]](https://arxiv.org/abs/2507.06892) ![](https://img.shields.io/badge/arXiv-2025.07-red)
 
+* Learning CLI Agents with Structured Action Credit under Selective Observation (A³, NeurIPS 2026) [[Paper]](https://arxiv.org/abs/2605.08013) [[Code]](https://github.com/Hoyant-Su/Agentic-RL-A3) ![](https://img.shields.io/badge/NeurIPS-2026-blue)
+
 ---
 
 ##  MCTS/Tree Search
