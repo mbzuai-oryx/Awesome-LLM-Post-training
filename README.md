@@ -318,6 +318,7 @@ A taxonomy of post-training approaches for **LLMs**, categorized into Fine-tunin
 
 - [LLM for RL Workshop at NeurIPS 2023](https://neurips.cc)  
 - [OpenAI Research Blog on RLHF](https://openai.com/research)  
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ---
 
