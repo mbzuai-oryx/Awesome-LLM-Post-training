@@ -143,6 +143,7 @@ A taxonomy of post-training approaches for **LLMs**, categorized into Fine-tunin
 ## Policy Optimization
 
 * Squeeze the Soaked Sponge: Efficient Off-policy Reinforcement Finetuning for Large Language Model [[Paper]](https://arxiv.org/abs/2507.06892) ![](https://img.shields.io/badge/arXiv-2025.07-red)
+* Mastering Complex Control in MOBA Games with Deep Reinforcement Learning (Dual-Clip PPO) [[Paper]](https://arxiv.org/abs/1912.09729) ![](https://img.shields.io/badge/AAAI-2020-blue)
 
 ---
 
