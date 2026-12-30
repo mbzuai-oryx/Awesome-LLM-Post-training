@@ -142,6 +142,7 @@ A taxonomy of post-training approaches for **LLMs**, categorized into Fine-tunin
 
 ## Policy Optimization
 
+* Tail-Likelihood Reinforcement Learning [[Paper]](https://arxiv.org/abs/2609.02987) ![](https://img.shields.io/badge/arXiv-2026.09-red) [[Code]](https://github.com/Zanette-Labs/TailRL)
 * Squeeze the Soaked Sponge: Efficient Off-policy Reinforcement Finetuning for Large Language Model [[Paper]](https://arxiv.org/abs/2507.06892) ![](https://img.shields.io/badge/arXiv-2025.07-red)
 
 ---
